@@ -231,7 +231,7 @@ function renderContact() {
 
         <div class="h-80 md:h-auto bg-white/5 rounded-3xl overflow-hidden border border-white/10 p-2">
           <iframe 
-            src="${shopInfo.mapsEmbed}" 
+            src="${"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3961.7977298745805!2d110.78993640000002!3d-6.7944485!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e70dcb37ef84d01%3A0x2444fee529269334!2sFotokopi%20Warna%20Al-Huda%20Jetak!5e0!3m2!1sid!2sid!4v1765896656220!5m2!1sid!2sid"}" 
             width="100%" 
             height="100%" 
             style="border: 0; border-radius: 1.5rem;" 
