@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1" />
+
+    <meta property="og:title" content="CopyPrint Express - Jasa Fotocopy & Percetakan" />
+    <meta property="og:description" content="Cepat, Murah, dan Berkualitas. Solusi percetakan dokumen Anda dengan sentuhan ceria!" />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="CopyPrint Express" />
+    <meta name="twitter:description" content="Cepat, Murah, dan Berkualitas. Solusi percetakan dokumen Anda dengan sentuhan ceria!" />
+
+    <title>CopyPrint Express</title>
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS (CDN) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              background: 'hsl(210 20% 98%)',
+              foreground: 'hsl(222 47% 11%)',
+              card: 'hsl(0 0% 100%)',
+              'card-foreground': 'hsl(222 47% 11%)',
+              popover: 'hsl(0 0% 100%)',
+              'popover-foreground': 'hsl(222 47% 11%)',
+              primary: 'hsl(199 89% 48%)',
+              'primary-foreground': 'hsl(0 0% 100%)',
+              secondary: 'hsl(222 47% 11%)',
+              'secondary-foreground': 'hsl(210 40% 98%)',
+              muted: 'hsl(210 40% 96%)',
+              'muted-foreground': 'hsl(215 16% 47%)',
+              accent: 'hsl(199 89% 95%)',
+              'accent-foreground': 'hsl(199 89% 30%)',
+              destructive: 'hsl(0 84% 60%)',
+              'destructive-foreground': 'hsl(0 0% 98%)',
+              border: 'hsl(214 32% 91%)',
+              input: 'hsl(214 32% 91%)',
+              ring: 'hsl(199 89% 48%)',
+            },
+            fontFamily: {
+              display: ['Fredoka', 'cursive'],
+              body: ['Quicksand', 'sans-serif'],
+            },
+            borderRadius: {
+              lg: '1rem',
+              md: '0.75rem',
+              sm: '0.5rem',
+            }
+          }
+        }
+      }
+    </script>
+
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body class="antialiased">
+    
+    <!-- Navigation -->
+    <nav id="navigation" class="fixed top-0 w-full z-50 transition-all duration-300 bg-transparent py-4"></nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="min-h-screen flex items-center pt-20 relative overflow-hidden bg-gradient-to-br from-background via-white to-secondary/30"></section>
+
+    <!-- Equipment Specs -->
+    <section id="specs" class="py-24 bg-white relative">
+      <div class="container mx-auto px-4">
+        <div class="text-center mb-16 animate-in-view">
+          <span class="inline-block mb-4 text-primary border border-primary rounded-full px-4 py-1 text-sm font-semibold">
+            Teknologi Kami
+          </span>
+          <h2 class="text-4xl md:text-5xl font-display font-bold text-foreground mb-4">
+            Alat Tempur Canggih
+          </h2>
+          <p class="text-muted-foreground text-lg max-w-2xl mx-auto">
+            Kami menggunakan mesin-mesin terbaru untuk memastikan hasil cetakan Anda tajam, cepat, dan berkualitas.
+          </p>
+        </div>
+        <div class="grid md:grid-cols-3 gap-8">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Catalog -->
+    <section id="catalog" class="py-24 bg-secondary/10">
+      <div class="container mx-auto px-4">
+        <h2 class="text-5xl font-display font-bold text-center mb-16 animate-in-view">
+          Katalog Layanan
+        </h2>
+        <div id="catalog-list" class="space-y-24">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="py-24 bg-white">
+      <div class="container mx-auto px-4" id="contact-content">
+        <!-- Populated by JS -->
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="footer" class="bg-white py-8 border-t border-border/50"></footer>
+
+    <!-- Modal -->
+    <div id="modal" class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/50 backdrop-blur-sm hidden" onclick="if(event.target === this) closeModal()">
+      <div class="bg-white rounded-3xl overflow-hidden max-w-2xl w-full shadow-2xl animate-in slide-in-from-bottom-10 fade-in duration-300" id="modal-content-dynamic">
+        <!-- Dynamic Content -->
+      </div>
+    </div>
+
+    <!-- Logic -->
+    <script type="module" src="script.js"></script>
+  </body>
+</html>
